@@ -19,8 +19,9 @@
     <label for="age">年齢：</label>
     <input type="number" id="age" name="age" min="1" max="150"><br><br>
 
-    <label for="tel">電話番号：</label>
-    <input type="text" id="tel" name="tel"><br><br>
+    <label for="phone">電話番号：</label>
+    <input type="text" id="phone" name="phone"><br><br>
+
 
     <label for="email">メールアドレス：</label>
     <input type="email" id="email" name="email"><br><br>
@@ -31,15 +32,14 @@
     <label for="question">質問内容：</label>
     <textarea id="question" name="question" rows="4"></textarea><br><br>
 
-    <p >性別：</p>
-    <input type="radio" id="male" name="gender" value="男性">
-    <label for="male">男性</label>
+    <label for="gender">性別：</label>
+    <select id="gender" name="gender">
+         <option value="">選択してください</option>
+         <option value="男性">男性</option>
+         <option value="女性">女性</option>
+         <option value="その他">その他</option>
+    </select>
 
-    <input type="radio" id="female" name="gender" value="女性">
-    <label for="female">女性</label>
-
-    <input type="radio" id="other" name="gender" value="その他">
-    <label for="other">その他</label>
 
     <br><br>
 
